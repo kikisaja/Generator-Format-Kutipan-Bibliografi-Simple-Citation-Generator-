@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Citation Generator 📚</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 160</span>
+            <h1>📚 CITATION GENERATOR</h1>
+            <p>Buat format daftar pustaka gaya APA Style sederhana secara instan!</p>
+        </header>
+
+        <!-- Form Input Sitasi -->
+        <div class="citation-form">
+            <div class="input-group">
+                <label for="input-author">Nama Penulis (Contoh: Sugiyono):</label>
+                <input type="text" id="input-author" placeholder="Nama Belakang, Nama Depan" required autocomplete="off">
+            </div>
+
+            <div class="input-grid">
+                <div class="input-group">
+                    <label for="input-year">Tahun Terbit:</label>
+                    <input type="number" id="input-year" placeholder="2024" min="1900" max="2030" required>
+                </div>
+                <div class="input-group">
+                    <label for="input-city">Kota Terbit:</label>
+                    <input type="text" id="input-city" placeholder="Jakarta" required autocomplete="off">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="input-title">Judul Buku:</label>
+                <input type="text" id="input-title" placeholder="Metode Penelitian Pendidikan" required autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="input-publisher">Nama Penerbit:</label>
+                <input type="text" id="input-publisher" placeholder="Alfabeta" required autocomplete="off">
+            </div>
+
+            <button type="button" id="btn-generate" class="btn-generate">✨ GENERATE SITASI APA</button>
+        </div>
+
+        <!-- Output Area -->
+        <div class="output-section">
+            <div class="output-header">
+                <label for="citation-output">Hasil Format Daftar Pustaka:</label>
+                <button type="button" id="btn-copy" class="btn-copy">📋 Salin Sitasi</button>
+            </div>
+            <textarea id="citation-output" readonly placeholder="Hasil sitasi akan muncul di sini..."></textarea>
+        </div>
+
+        <!-- Toast Notification -->
+        <div id="toast" class="toast hidden">Sitasi berhasil disalin! 🚀</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
